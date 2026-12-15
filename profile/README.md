@@ -4,12 +4,14 @@
 
 Harbourworks is the developer-tools workshop of [Dynamo Maritime](https://dynamomaritime.com), an independent software company in the UK. We make focused tools that each do one job properly, for indie builders, small teams and the agencies that ship for them.
 
+Dynamo Maritime's main work is an [offshore monitoring service](https://dynamomaritime.com), which is in development and not yet available. Its code is private.
+
 ## Tools
 
 | Tool | What it does | Status |
 | --- | --- | --- |
 | [**Seaworthy**](https://dynamomaritime.com/seaworthy) | A pre-launch security check for AI-built apps. Finds leaked keys, open database rules, unprotected API routes, unverified payment webhooks and unsafe LLM code, on your own machine. `npx seaworthy-cli` | Available · [npm](https://www.npmjs.com/package/seaworthy-cli) · [source](https://github.com/harbourworks/seaworthy) |
-| [**Soundings**](https://dynamomaritime.com/soundings) | Evidence-backed answers to client security questionnaires, run locally. Scans a project, asks only what the code cannot answer, and drafts privacy notices, subprocessor lists and impact assessments where every statement has a source. `npx soundings-cli` | Available · [npm](https://www.npmjs.com/package/soundings-cli) · [source](https://github.com/harbourworks/soundings) |
+| [**Soundings**](https://dynamomaritime.com/soundings) | Evidence-backed answers to client security questionnaires, run locally. Scans a project and asks only what the code cannot answer. Soundings Pro drafts privacy notices, subprocessor lists and impact assessments where every statement has a source. `npx soundings-cli` | Available · [npm](https://www.npmjs.com/package/soundings-cli) · [source](https://github.com/harbourworks/soundings) |
 
 More tools are in the works.
 
